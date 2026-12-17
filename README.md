@@ -18,6 +18,13 @@ Theme builder. Load a wallpaper, icons and colours, choose blur or
 solid, intensity and styles, preview in realtime, then apply.
 Nothing is preloaded — the theme is built from chosen assets.
 
+### Player Controls 1.0.0 — `player-controls-1.0.0.nx`
+
+Player gestures and lock. Swipe up or down on the left half to change
+brightness and on the right half to change volume, with a small level
+bar. Adds the lock button in the player's usual spot. Each feature has
+its own switch. Needs NexPlayer 5.1.0 or later.
+
 ## Install
 
 1. Download the `.nx` file from Releases.
