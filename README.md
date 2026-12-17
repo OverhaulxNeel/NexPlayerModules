@@ -35,6 +35,15 @@ OpenSubtitles API key, stored encrypted on the phone; deleting the
 module deletes the key and every download. Each feature has its own
 switch. Needs NexPlayer 5.1.0 or later.
 
+### Updates 1.0.0 — `updates-1.0.0.nx`
+
+Checks GitHub once a day, the first time NexPlayer opens, for a newer
+NexPlayer. When one is out, a red dot appears on the Modules tab: open
+the module to read what's new, download it and install. Nothing
+downloads or installs without your tap, and only an update signed with
+NexPlayer's own key can be installed. Works on phones and TVs. Each
+feature has its own switch. Needs NexPlayer 5.1.0 or later.
+
 ## Install
 
 1. Download the `.nx` file from Releases.
