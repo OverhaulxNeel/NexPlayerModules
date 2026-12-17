@@ -25,6 +25,16 @@ brightness and on the right half to change volume, with a small level
 bar. Adds the lock button in the player's usual spot. Each feature has
 its own switch. Needs NexPlayer 5.1.0 or later.
 
+### Subtitles 1.0.0 — `subtitles-1.0.0.nx`
+
+Download subtitles from OpenSubtitles in the player: open Audio &
+Subtitles and tap **Download subtitles**. Local files are matched
+exactly by their hash; SMB files by title. The chosen subtitle comes
+back when you play the same video again. Uses your own free
+OpenSubtitles API key, stored encrypted on the phone; deleting the
+module deletes the key and every download. Each feature has its own
+switch. Needs NexPlayer 5.1.0 or later.
+
 ## Install
 
 1. Download the `.nx` file from Releases.
