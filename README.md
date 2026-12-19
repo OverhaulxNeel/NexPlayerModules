@@ -6,17 +6,21 @@ file with NexPlayer.
 
 ## Modules
 
-### Vault 1.0.3 — `vault-1.0.3.nx`
+### Vault 1.0.4 — `vault-1.0.4.nx`
 
 Private vault for files. PIN and biometric gate, encrypted private
 storage, import and export through the system picker. Vault data
 stays inside the module's private storage and is removed with it.
+Signed with signature v2; needs NexPlayer 5.1.0 or later. On older
+NexPlayer, use `vault-1.0.3.nx`.
 
-### NexPlayer Theme 1.0.3 — `nexplayer-theme-1.0.3.nx`
+### NexPlayer Theme 1.0.4 — `nexplayer-theme-1.0.4.nx`
 
 Theme builder. Load a wallpaper, icons and colours, choose blur or
 solid, intensity and styles, preview in realtime, then apply.
 Nothing is preloaded — the theme is built from chosen assets.
+Signed with signature v2; needs NexPlayer 5.1.0 or later. On older
+NexPlayer, use `nexplayer-theme-1.0.3.nx`.
 
 ### Player Controls 1.0.0 — `player-controls-1.0.0.nx`
 
@@ -35,7 +39,7 @@ OpenSubtitles API key, stored encrypted on the phone; deleting the
 module deletes the key and every download. Each feature has its own
 switch. Needs NexPlayer 5.1.0 or later.
 
-### Updates 1.0.0 — `updates-1.0.0.nx`
+### Updates 1.0.1 — `updates-1.0.1.nx`
 
 Checks GitHub once a day, the first time NexPlayer opens, for a newer
 NexPlayer. When one is out, a red dot appears on the Modules tab: open
