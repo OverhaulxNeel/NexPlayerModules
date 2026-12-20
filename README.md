@@ -69,6 +69,18 @@ frame-step buttons pause and move one frame per tap (off by default).
 Each feature has its own switch. Nothing is saved.
 Needs NexPlayer 5.2.0 or later.
 
+### Media Info 1.0.0 — `media-info-1.0.0.nx`
+
+A file's quality and codecs at a glance, in the app's own places. Open
+⋮ → Details on a video or audio file (local or SMB): Media info sits
+under the file's rows. In the player, ⋯ → Video information shows the
+same for what is playing. A top line sums it up (for example
+`1080p · HEVC 10-bit · 5.1 E-AC-3`), then format and bitrate, each
+video, audio and subtitle track, and whether this phone decodes the
+video in hardware. Copy puts it all on the clipboard. Each place has
+its own switch; turned off, the app's own screens come back. Nothing
+is saved. Needs NexPlayer 5.2.0 or later.
+
 ## Install
 
 1. Download the `.nx` file from Releases.
