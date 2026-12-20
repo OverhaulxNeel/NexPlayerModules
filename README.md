@@ -48,6 +48,17 @@ downloads or installs without your tap, and only an update signed with
 NexPlayer's own key can be installed. Works on phones and TVs. Each
 feature has its own switch. Needs NexPlayer 5.1.0 or later.
 
+### Skip Intro 1.0.0 — `skip-intro-1.0.0.nx`
+
+Skips a show's intro and credits on its own. While an episode plays,
+tap the Skip Intro button on the player to mark where the intro starts
+and ends and where the credits start. Every file in that folder then
+jumps past the intro and, at the credits, to the end. Marks are saved
+per folder; edit or clear them from the module screen. Seeking back
+into the intro does not skip it again. Files opened from another app
+(content:// links) can't be marked. Each feature has its own switch.
+Needs NexPlayer 5.1.0 or later.
+
 ## Install
 
 1. Download the `.nx` file from Releases.
