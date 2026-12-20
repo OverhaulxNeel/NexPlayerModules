@@ -59,6 +59,16 @@ into the intro does not skip it again. Files opened from another app
 (content:// links) can't be marked. Each feature has its own switch.
 Needs NexPlayer 5.1.0 or later.
 
+### A-B Repeat 1.0.0 — `ab-repeat-1.0.0.nx`
+
+Loops part of a video exactly. Tap the A-B button on the player once to
+set A and again to set B: the part between them repeats. Tap a third
+time to stop. Seeking, -10 or +10 inside the loop keeps it; jumping
+past B goes back to A; opening another video clears it. Optional
+frame-step buttons pause and move one frame per tap (off by default).
+Each feature has its own switch. Nothing is saved.
+Needs NexPlayer 5.2.0 or later.
+
 ## Install
 
 1. Download the `.nx` file from Releases.
