@@ -81,6 +81,14 @@ video in hardware. Copy puts it all on the clipboard. Each place has
 its own switch; turned off, the app's own screens come back. Nothing
 is saved. Needs NexPlayer 5.2.0 or later.
 
+### DLNA 1.0.0 — `dlna-1.0.0.nx`
+
+Media servers on your Wi-Fi (Jellyfin, Plex, a NAS, a TV or a PC
+sharing media) show in Network by themselves. Tap one to browse its
+folders and play videos and music in NexPlayer. Servers you have used
+stay listed, marked "Not found" when they are off; long-press → Forget
+removes one. Pictures are not shown. Needs NexPlayer 5.3.0 or later.
+
 ## Install
 
 1. Download the `.nx` file from Releases.
