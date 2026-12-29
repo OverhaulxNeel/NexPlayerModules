@@ -1,6 +1,6 @@
 # NexPlayer Modules
 
-Official signed `.nx` modules for NexPlayer. Latest set for NexPlayer 6.0.4; earlier modules keep working on it without reinstall. Modules install
+Official signed `.nx` modules for NexPlayer. Latest set for NexPlayer 7.6.0; earlier modules keep working on it without reinstall. Modules install
 inside the app from the Modules section, or by opening the `.nx`
 file with NexPlayer.
 
@@ -12,14 +12,14 @@ the generic module icon.
 
 ## Modules
 
-### Vault 1.0.6 — `vault-1.0.6.nx`
+### Vault 1.0.8 — `vault-1.0.8.nx`
 
 Private vault for files. PIN and biometric gate, encrypted private
 storage, import and export through the system picker. Vault data
 stays inside the module's private storage and is removed with it.
 Signed with signature v2; needs NexPlayer 5.1.0 or later.
 
-### NexPlayer Theme 1.0.6 — `nexplayer-theme-1.0.6.nx`
+### NexPlayer Theme 1.0.8 — `nexplayer-theme-1.0.8.nx`
 
 Theme builder. Load a wallpaper, icons and colours, choose blur or
 solid, intensity and styles, preview in realtime, then apply.
@@ -33,7 +33,7 @@ brightness and on the right half to change volume, with a small level
 bar. Adds the lock button in the player's usual spot. Each feature has
 its own switch. Needs NexPlayer 5.1.0 or later.
 
-### Subtitles 1.0.2 — `subtitles-1.0.2.nx`
+### Subtitles 1.0.3 — `subtitles-1.0.3.nx`
 
 Download subtitles from OpenSubtitles in the player: open Audio &
 Subtitles and tap **Download subtitles**. Local files are matched
@@ -43,7 +43,7 @@ OpenSubtitles API key, stored encrypted on the phone; deleting the
 module deletes the key and every download. Each feature has its own
 switch. Needs NexPlayer 5.1.0 or later.
 
-### Updates 1.0.3 — `updates-1.0.3.nx`
+### Updates 1.0.5 — `updates-1.0.5.nx`
 
 Checks GitHub once a day, the first time NexPlayer opens, for a newer
 NexPlayer. When one is out, a red dot appears on the Modules tab: open
@@ -85,7 +85,7 @@ video in hardware. Copy puts it all on the clipboard. Each place has
 its own switch; turned off, the app's own screens come back. Nothing
 is saved. Needs NexPlayer 5.2.0 or later.
 
-### DLNA 1.0.2 — `dlna-1.0.2.nx`
+### DLNA 1.0.3 — `dlna-1.0.3.nx`
 
 Media servers on your Wi-Fi (Jellyfin, Plex, a NAS, a TV or a PC
 sharing media) show in Network by themselves. Tap one to browse its
@@ -107,6 +107,29 @@ idle; playback continues. Audio tracks can be switched; subtitles
 are not yet supported while casting. Needs NexPlayer 6.0.2 or later
 (the host carries the cast engine, disabled until this module
 enables it; the install screen shows the `cast` permission).
+
+### Watch Stats 1.0.0 — `watch-stats-1.0.0.nx`
+
+See how much you watch: hours per week, month, year and all time, top
+shows and streaks. Counts videos from the day you install it; music,
+Vault and hidden folders are never counted. Everything stays on the
+phone. Needs NexPlayer 5.3.0 or later.
+
+### Privacy 1.0.0 — `privacy-1.0.0.nx`
+
+Kids and Guest profiles, or your own. Choose which folders each one
+sees, then lock NexPlayer to it with a PIN. Settings, modules,
+deleting and your history stay closed until the PIN is entered.
+Deleting the module removes the profiles and the PIN. Needs NexPlayer
+7.6.0 or later.
+
+### Backup 1.0.0 — `backup-1.0.0.nx`
+
+Saves settings, favorites, history, servers, profiles and module data
+to one file, and restores them on this phone or a new one. A password
+is optional, but required to include server logins. Restoring never
+deletes anything, and Vault files are never included. Needs NexPlayer
+7.6.0 or later.
 
 ## Install
 
